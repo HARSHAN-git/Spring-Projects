@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Product Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Enjoy Shoping :)</h1>
+
+        <a href="admin.html" class="customize-btn">
+            ⚙ Customize Products
+        </a>
+    </header>
+
+    <main>
+
+        <section class="search-section">
+            <h2>Explore Products</h2>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search for products..."
+            >
+        </section>
+
+        <section class="products-section">
+            <h2>All Products</h2>
+
+            <div id="product-list">
+                <!-- Products loaded from backend -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- AI Shopping Assistant -->
+
+    <button id="ai-toggle" class="ai-float-btn">
+        ✨ AI Assistant
+    </button>
+
+    <div class="ai-chat" id="ai-chat">
+
+        <div class="chat-header">
+            <div>
+                <h3>Shopping Assistant ✨</h3>
+                <small>Here to help you shop!</small>
+            </div>
+
+            <button id="close-chat">×</button>
+        </div>
+
+        <div id="chat-messages" class="chat-messages">
+            <div class="bot-message">
+                Hey! 👋 Looking for something?
+                Ask me about products, prices or recommendations!
+            </div>
+        </div>
+
+        <form id="ai-form" class="chat-input">
+            <input
+                type="text"
+                id="ai-query"
+                placeholder="Ask your shopping query..."
+                required
+            >
+            <button type="submit">➤</button>
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="AIchat.js"></script>
+</body>
+</html>

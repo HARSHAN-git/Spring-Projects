@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Customization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <h1>Product Customization</h1>
+
+        <a href="index.html" class="customize-btn">
+            ← Back to Products
+        </a>
+    </header>
+
+    <main>
+
+        <h2>Add New Product</h2>
+
+        <form id="add-form">
+
+            <label>Product Name</label>
+            <input type="text" id="addName" required>
+
+            <label>Product Price</label>
+            <input type="number" id="addPrice" required>
+
+            <button type="submit">Add Product</button>
+
+        </form>
+
+        <h2>Update Product</h2>
+
+        <form id="update-form">
+
+            <label>Product ID</label>
+            <input type="number" id="updateId" required>
+
+            <label>Product Name</label>
+            <input type="text" id="updateName" required>
+
+            <label>Product Price</label>
+            <input type="number" id="updatePrice" required>
+
+            <button type="submit">Update Product</button>
+
+        </form>
+
+        <h2>Delete Product</h2>
+
+        <form id="delete-form">
+
+            <label>Product ID</label>
+            <input type="number" id="deleteId" required>
+
+            <button type="submit">Delete Product</button>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
